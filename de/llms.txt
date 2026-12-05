@@ -436,9 +436,11 @@
 ## Agenten
 
 - [Agenten](https://casdoor.ai/de/docs/agent/overview/): Registrieren und verwalten Sie KI-Agenten in Casdoor.
-- [Token vault](https://casdoor.ai/de/docs/agent/token-vault/): Let AI agents call GitHub, Google and other APIs for a user, without ever holding the user's password or refresh token.
-- [AI connections](https://casdoor.ai/de/docs/agent/ai-connections/): See which agents, AI clients and MCP clients act for your users, and revoke them at once.
-- [SSF event streams](https://casdoor.ai/de/docs/agent/ssf/): Push CAEP and RISC security events to MCP servers and APIs when sessions are revoked, users are disabled or passwords change.
+- [Token Vault](https://casdoor.ai/de/docs/agent/token-vault/): Lassen Sie AI-Agenten GitHub, Google und andere APIs im Namen eines Benutzers aufrufen, ohne jemals das Passwort oder das Refresh-Token des Benutzers zu halten.
+- [AI-Verbindungen](https://casdoor.ai/de/docs/agent/ai-connections/): Sehen Sie, welche Agenten, AI-Clients und MCP-Clients für Ihre Benutzer handeln, und widerrufen Sie sie alle auf einmal.
+- [SSF-Ereignisströme](https://casdoor.ai/de/docs/agent/ssf/): Senden Sie CAEP- und RISC-Sicherheitsereignisse an MCP-Server und APIs, wenn Sitzungen widerrufen, Benutzer deaktiviert oder Passwörter geändert werden.
+- [AuthZEN decision API](https://casdoor.ai/de/docs/agent/authzen/): Ask Casdoor whether a user or an agent may do something, with the OpenID AuthZEN Authorization API, from an API gateway, an MCP server, or a RAG retriever.
+- [Untrusted content and high-risk tools](https://casdoor.ai/de/docs/agent/untrusted-content/): After an agent reads a web page, an email, or an issue for a user, block its high-risk MCP tools or have the user approve them, against indirect prompt injection.
 
 ## Einträge
 

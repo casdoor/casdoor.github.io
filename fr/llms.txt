@@ -436,6 +436,9 @@
 ## Agents d'IA
 
 - [Agents d'IA](https://casdoor.ai/fr/docs/agent/overview/): Enregistrer et gérer les agents IA dans Casdoor.
+- [Token vault](https://casdoor.ai/fr/docs/agent/token-vault/): Let AI agents call GitHub, Google and other APIs for a user, without ever holding the user's password or refresh token.
+- [AI connections](https://casdoor.ai/fr/docs/agent/ai-connections/): See which agents, AI clients and MCP clients act for your users, and revoke them at once.
+- [SSF event streams](https://casdoor.ai/fr/docs/agent/ssf/): Push CAEP and RISC security events to MCP servers and APIs when sessions are revoked, users are disabled or passwords change.
 
 ## Entrées
 

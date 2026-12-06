@@ -439,8 +439,10 @@
 - [令牌保管库](https://casdoor.ai/zh/docs/agent/token-vault/): 让 AI 代理为用户调用 GitHub、Google 和其他 API，而无需持有用户的密码或刷新令牌。
 - [AI 连接](https://casdoor.ai/zh/docs/agent/ai-connections/): 查看哪些代理、AI 客户端和 MCP 客户端代表您的用户行事，并一次性撤销它们。
 - [SSF 事件流](https://casdoor.ai/zh/docs/agent/ssf/): 当会话被撤销、用户被禁用或密码更改时，向 MCP 服务器和 API 推送 CAEP 和 RISC 安全事件。
-- [AuthZEN decision API](https://casdoor.ai/zh/docs/agent/authzen/): Ask Casdoor whether a user or an agent may do something, with the OpenID AuthZEN Authorization API, from an API gateway, an MCP server, or a RAG retriever.
-- [Untrusted content and high-risk tools](https://casdoor.ai/zh/docs/agent/untrusted-content/): After an agent reads a web page, an email, or an issue for a user, block its high-risk MCP tools or have the user approve them, against indirect prompt injection.
+- [AuthZEN 决策 API](https://casdoor.ai/zh/docs/agent/authzen/): 使用 OpenID AuthZEN 授权 API，从 API 网关、MCP 服务器或 RAG 检索器询问 Casdoor 用户或代理是否有权执行某项操作。
+- [不可信内容与高风险工具](https://casdoor.ai/zh/docs/agent/untrusted-content/): 在代理为用户读取网页、电子邮件或问题后，为了防止间接提示注入，阻止其高风险 MCP 工具或要求用户批准这些工具的使用。
+- [A2A agent cards and allowed callers](https://casdoor.ai/zh/docs/agent/a2a/): Publish signed A2A agent cards from Casdoor, list the agents of an organization, and choose which agents may get tokens to call an agent.
+- [Web Bot Auth](https://casdoor.ai/zh/docs/agent/web-bot-auth/): Give an agent an Ed25519 key, publish it in Casdoor's HTTP message signatures directory, and sign the agent's requests so that websites can tell it from scrapers.
 
 ## 条目
 

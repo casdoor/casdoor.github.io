@@ -439,8 +439,10 @@
 - [Token vault](https://casdoor.ai/pt/docs/agent/token-vault/): Permita que agentes de IA chamem APIs do GitHub, Google e outros serviços para um usuário, sem nunca manter a senha ou o token de refresh do usuário.
 - [Conexões de IA](https://casdoor.ai/pt/docs/agent/ai-connections/): Veja quais agentes, clientes de IA e clientes MCP atuam em nome dos seus usuários e revogue-os de uma só vez.
 - [SSF event streams](https://casdoor.ai/pt/docs/agent/ssf/): Envie eventos de segurança CAEP e RISC para servidores MCP e APIs quando sessões forem revogadas, usuários forem desabilitados ou senhas forem alteradas.
-- [AuthZEN decision API](https://casdoor.ai/pt/docs/agent/authzen/): Ask Casdoor whether a user or an agent may do something, with the OpenID AuthZEN Authorization API, from an API gateway, an MCP server, or a RAG retriever.
-- [Untrusted content and high-risk tools](https://casdoor.ai/pt/docs/agent/untrusted-content/): After an agent reads a web page, an email, or an issue for a user, block its high-risk MCP tools or have the user approve them, against indirect prompt injection.
+- [AuthZEN decision API](https://casdoor.ai/pt/docs/agent/authzen/): Pergunte ao Casdoor se um usuário ou agente pode fazer algo, usando a OpenID AuthZEN Authorization API, a partir de um gateway de API, um servidor MCP ou um recuperador RAG.
+- [Conteúdo não confiável e ferramentas de alto risco](https://casdoor.ai/pt/docs/agent/untrusted-content/): Depois que um agente lê uma página web, um e-mail ou uma issue para um usuário, bloqueie suas ferramentas MCP de alto risco ou faça o usuário aprová-las, contra injeção indireta de prompt.
+- [A2A agent cards and allowed callers](https://casdoor.ai/pt/docs/agent/a2a/): Publish signed A2A agent cards from Casdoor, list the agents of an organization, and choose which agents may get tokens to call an agent.
+- [Web Bot Auth](https://casdoor.ai/pt/docs/agent/web-bot-auth/): Give an agent an Ed25519 key, publish it in Casdoor's HTTP message signatures directory, and sign the agent's requests so that websites can tell it from scrapers.
 
 ## Entradas
 

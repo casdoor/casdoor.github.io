@@ -439,8 +439,10 @@
 - [Coffre-fort de jetons](https://casdoor.ai/fr/docs/agent/token-vault/): Permettre aux agents IA d'appeler les API GitHub, Google et autres pour un utilisateur, sans jamais détenir le mot de passe ou le jeton de rafraîchissement de l'utilisateur.
 - [Connexions IA](https://casdoor.ai/fr/docs/agent/ai-connections/): Découvrez quels agents, clients IA et clients MCP agissent pour vos utilisateurs, et révoquez-les en une seule fois.
 - [Flux d'événements SSF](https://casdoor.ai/fr/docs/agent/ssf/): Poussez les événements de sécurité CAEP et RISC vers les serveurs MCP et les API lorsque les sessions sont révoquées, les utilisateurs désactivés ou les mots de passe modifiés.
-- [AuthZEN decision API](https://casdoor.ai/fr/docs/agent/authzen/): Ask Casdoor whether a user or an agent may do something, with the OpenID AuthZEN Authorization API, from an API gateway, an MCP server, or a RAG retriever.
-- [Untrusted content and high-risk tools](https://casdoor.ai/fr/docs/agent/untrusted-content/): After an agent reads a web page, an email, or an issue for a user, block its high-risk MCP tools or have the user approve them, against indirect prompt injection.
+- [API de décision AuthZEN](https://casdoor.ai/fr/docs/agent/authzen/): Demandez à Casdoor si un utilisateur ou un agent est autorisé à effectuer une action, via l'API d'autorisation OpenID AuthZEN, depuis une passerelle API, un serveur MCP ou un récupérateur RAG.
+- [Contenu non fiable et outils à haut risque](https://casdoor.ai/fr/docs/agent/untrusted-content/): Après qu'un agent a lu une page web, un e-mail ou un ticket pour un utilisateur, bloquez ses outils MCP à haut risque ou faites-les approuver par l'utilisateur, contre l'injection indirecte de prompt.
+- [A2A agent cards and allowed callers](https://casdoor.ai/fr/docs/agent/a2a/): Publish signed A2A agent cards from Casdoor, list the agents of an organization, and choose which agents may get tokens to call an agent.
+- [Web Bot Auth](https://casdoor.ai/fr/docs/agent/web-bot-auth/): Give an agent an Ed25519 key, publish it in Casdoor's HTTP message signatures directory, and sign the agent's requests so that websites can tell it from scrapers.
 
 ## Entrées
 

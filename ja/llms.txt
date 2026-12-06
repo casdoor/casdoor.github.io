@@ -439,8 +439,10 @@
 - [トークンボルト](https://casdoor.ai/ja/docs/agent/token-vault/): ユーザーのパスワードやリフレッシュトークンを保持することなく、AI エージェントがユーザーのために GitHub や Google などの API を呼び出せるようにします。
 - [AI 接続](https://casdoor.ai/ja/docs/agent/ai-connections/): ユーザーの代わりに動作するエージェント、AI クライアント、MCP クライアントを確認し、それらをまとめて取り消します。
 - [SSF イベントストリーム](https://casdoor.ai/ja/docs/agent/ssf/): セッションの取り消し、ユーザーの無効化、パスワードの変更時に、CAEP および RISC セキュリティイベントを MCP サーバーと API にプッシュします。
-- [AuthZEN decision API](https://casdoor.ai/ja/docs/agent/authzen/): Ask Casdoor whether a user or an agent may do something, with the OpenID AuthZEN Authorization API, from an API gateway, an MCP server, or a RAG retriever.
-- [Untrusted content and high-risk tools](https://casdoor.ai/ja/docs/agent/untrusted-content/): After an agent reads a web page, an email, or an issue for a user, block its high-risk MCP tools or have the user approve them, against indirect prompt injection.
+- [AuthZEN 決定 API](https://casdoor.ai/ja/docs/agent/authzen/): OpenID AuthZEN 認可 API を使用して、API ゲートウェイ、MCP サーバー、または RAG リトリーバーから、ユーザーまたはエージェントがある操作を実行できるかどうかを Casdoor に問い合わせます。
+- [信頼できないコンテンツと高リスクツール](https://casdoor.ai/ja/docs/agent/untrusted-content/): エージェントがユーザーのために Web ページ、メール、またはイシューを読み取った後、間接的なプロンプトインジェクションに対抗するために、その高リスク MCP ツールをブロックするか、ユーザーに承認させます。
+- [A2A agent cards and allowed callers](https://casdoor.ai/ja/docs/agent/a2a/): Publish signed A2A agent cards from Casdoor, list the agents of an organization, and choose which agents may get tokens to call an agent.
+- [Web Bot Auth](https://casdoor.ai/ja/docs/agent/web-bot-auth/): Give an agent an Ed25519 key, publish it in Casdoor's HTTP message signatures directory, and sign the agent's requests so that websites can tell it from scrapers.
 
 ## エントリ
 

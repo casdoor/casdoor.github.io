@@ -438,11 +438,12 @@
 - [Agentes](https://casdoor.ai/es/docs/agent/overview/): Registra y gestiona agentes de IA en Casdoor.
 - [Bóveda de tokens](https://casdoor.ai/es/docs/agent/token-vault/): Permita que los agentes de IA llamen a GitHub, Google y otras APIs para un usuario, sin almacenar nunca la contraseña ni el token de refresco del usuario.
 - [Conexiones de IA](https://casdoor.ai/es/docs/agent/ai-connections/): Vea qué agentes, clientes de IA y clientes MCP actúan en nombre de sus usuarios, y revóquelos a la vez.
-- [SSF event streams](https://casdoor.ai/es/docs/agent/ssf/): Envíe eventos de seguridad CAEP y RISC a los servidores MCP y API cuando se revoquen sesiones, se deshabiliten usuarios o cambien contraseñas.
+- [SSF event streams and receivers](https://casdoor.ai/es/docs/agent/ssf/): Push CAEP and RISC security events to MCP servers and APIs when sessions are revoked, users are disabled or passwords change, and receive such events from Google, Microsoft Entra ID and Okta.
 - [API de decisiones AuthZEN](https://casdoor.ai/es/docs/agent/authzen/): Pregunte a Casdoor si un usuario o agente puede realizar una acción, mediante la API de autorización OpenID AuthZEN, desde una pasarela de API, un servidor MCP o un recuperador RAG.
 - [Contenido no confiable y herramientas de alto riesgo](https://casdoor.ai/es/docs/agent/untrusted-content/): Después de que un agente lea una página web, un correo electrónico o un issue para un usuario, bloquee sus herramientas MCP de alto riesgo o haga que el usuario las apruebe, contra la inyección indirecta de prompts.
-- [A2A agent cards and allowed callers](https://casdoor.ai/es/docs/agent/a2a/): Publish signed A2A agent cards from Casdoor, list the agents of an organization, and choose which agents may get tokens to call an agent.
-- [Web Bot Auth](https://casdoor.ai/es/docs/agent/web-bot-auth/): Give an agent an Ed25519 key, publish it in Casdoor's HTTP message signatures directory, and sign the agent's requests so that websites can tell it from scrapers.
+- [Pin MCP tool definitions](https://casdoor.ai/es/docs/agent/mcp-tool-pinning/): Hold an MCP tool whose name, description or input schema changes after an administrator allowed it, and flag tool descriptions with hidden instructions, against tool poisoning and rug pulls.
+- [Tarjetas de agentes A2A y llamantes permitidos](https://casdoor.ai/es/docs/agent/a2a/): Publique tarjetas de agentes A2A firmadas desde Casdoor, liste los agentes de una organización y elija qué agentes pueden obtener tokens para llamar a un agente.
+- [Web Bot Auth](https://casdoor.ai/es/docs/agent/web-bot-auth/): Dé a un agente una clave Ed25519, publíquela en el directorio de firmas de mensajes HTTP de Casdoor, y firme las solicitudes del agente para que los sitios web puedan distinguirlo de los scrapers.
 
 ## Entradas
 

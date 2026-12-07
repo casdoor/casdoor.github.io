@@ -438,10 +438,10 @@
 - [エージェント](https://casdoor.ai/ja/docs/agent/overview/): Casdoor で AI エージェントを登録・管理します。
 - [トークンボルト](https://casdoor.ai/ja/docs/agent/token-vault/): ユーザーのパスワードやリフレッシュトークンを保持することなく、AI エージェントがユーザーのために GitHub や Google などの API を呼び出せるようにします。
 - [AI 接続](https://casdoor.ai/ja/docs/agent/ai-connections/): ユーザーの代わりに動作するエージェント、AI クライアント、MCP クライアントを確認し、それらをまとめて取り消します。
-- [SSF event streams and receivers](https://casdoor.ai/ja/docs/agent/ssf/): Push CAEP and RISC security events to MCP servers and APIs when sessions are revoked, users are disabled or passwords change, and receive such events from Google, Microsoft Entra ID and Okta.
+- [SSF イベントストリームとレシーバー](https://casdoor.ai/ja/docs/agent/ssf/): Push CAEP and RISC security events to MCP servers and APIs when sessions are revoked, users are disabled or passwords change, and receive such events from Google, Microsoft Entra ID and Okta.
 - [AuthZEN 決定 API](https://casdoor.ai/ja/docs/agent/authzen/): OpenID AuthZEN 認可 API を使用して、API ゲートウェイ、MCP サーバー、または RAG リトリーバーから、ユーザーまたはエージェントがある操作を実行できるかどうかを Casdoor に問い合わせます。
 - [信頼できないコンテンツと高リスクツール](https://casdoor.ai/ja/docs/agent/untrusted-content/): エージェントがユーザーのために Web ページ、メール、またはイシューを読み取った後、間接的なプロンプトインジェクションに対抗するために、その高リスク MCP ツールをブロックするか、ユーザーに承認させます。
-- [Pin MCP tool definitions](https://casdoor.ai/ja/docs/agent/mcp-tool-pinning/): Hold an MCP tool whose name, description or input schema changes after an administrator allowed it, and flag tool descriptions with hidden instructions, against tool poisoning and rug pulls.
+- [MCP ツール定義のピン留め](https://casdoor.ai/ja/docs/agent/mcp-tool-pinning/): 管理者が許可した後に名前、説明、または入力スキーマが変更された MCP ツールを保留し、ツールポイズニングやラグプルに対抗するために、隠れた指示を含むツール説明をフラグ付けします。
 - [A2A エージェントカードと許可された呼び出し元](https://casdoor.ai/ja/docs/agent/a2a/): Casdoor から署名付き A2A エージェントカードを発行し、組織のエージェントを一覧表示し、エージェントを呼び出すためにトークンを取得できるエージェントを選択します。
 - [Web Bot Auth](https://casdoor.ai/ja/docs/agent/web-bot-auth/): エージェントに Ed25519 キーを与え、Casdoor の HTTP メッセージ署名ディレクトリに公開し、エージェントのリクエストに署名することで、ウェブサイトがスクレイパーと区別できるようにします。
 

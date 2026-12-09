@@ -336,6 +336,7 @@
 ## Certificados
 
 - [Descripción general](https://casdoor.ai/es/docs/cert/overview/): Usar certificados en Casdoor para firma JWT, SAML y seguridad del proveedor de pagos.
+- [Firmas post-cuánticas](https://casdoor.ai/es/docs/cert/post-quantum/): Firme los tokens de Casdoor con ML-DSA (FIPS 204) o firmas híbridas ML-DSA + ECDSA/Ed25519, identifique las claves que un ordenador cuántico podría romper, migrelas en un solo paso y aplique CNSA 2.0.
 
 ## Tokens
 

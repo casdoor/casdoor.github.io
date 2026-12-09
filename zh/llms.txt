@@ -336,6 +336,7 @@
 ## 证书
 
 - [概述](https://casdoor.ai/zh/docs/cert/overview/): 在Casdoor中使用证书进行JWT签名、SAML及支付提供商的安全保障。
+- [后量子签名](https://casdoor.ai/zh/docs/cert/post-quantum/): 使用 ML-DSA (FIPS 204) 或混合 ML-DSA + ECDSA/Ed25519 签名对 Casdoor 令牌进行签名，查找可能被量子计算机破解的密钥，一步完成迁移，并强制执行 CNSA 2.0。
 
 ## 令牌
 

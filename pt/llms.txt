@@ -336,6 +336,7 @@
 ## Certificados
 
 - [Visão Geral](https://casdoor.ai/pt/docs/cert/overview/): Use certificados no Casdoor para assinatura JWT, SAML e segurança do provedor de pagamento.
+- [Assinaturas pós-quânticas](https://casdoor.ai/pt/docs/cert/post-quantum/): Assine tokens do Casdoor com ML-DSA (FIPS 204) ou assinaturas híbridas ML-DSA + ECDSA/Ed25519, encontre as chaves que um computador quântico poderia quebrar, migre-as em uma etapa e aplique o CNSA 2.0.
 
 ## Tokens de acesso
 

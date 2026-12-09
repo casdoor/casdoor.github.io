@@ -336,6 +336,7 @@
 ## 証明書
 
 - [概要](https://casdoor.ai/ja/docs/cert/overview/): JWT 署名、SAML、決済プロバイダーのセキュリティのために Casdoor で証明書を使用します。
+- [ポスト量子署名](https://casdoor.ai/ja/docs/cert/post-quantum/): ML-DSA (FIPS 204) またはハイブリッドな ML-DSA + ECDSA/Ed25519 署名で Casdoor トークンに署名し、量子コンピュータによって破られる可能性のあるキーを検出し、ワンステップで移行して、CNSA 2.0 を強制します。
 
 ## トークン
 

@@ -336,6 +336,7 @@
 ## Certificats
 
 - [Vue d'ensemble](https://casdoor.ai/fr/docs/cert/overview/): Utilisez des certificats dans Casdoor pour la signature JWT, SAML et la sécurité des fournisseurs de paiement.
+- [Signatures post-quantiques](https://casdoor.ai/fr/docs/cert/post-quantum/): Signez les jetons Casdoor avec ML-DSA (FIPS 204) ou des signatures hybrides ML-DSA + ECDSA/Ed25519, identifiez les clés vulnérables aux ordinateurs quantiques, migrez-les en une étape et appliquez la norme CNSA 2.0.
 
 ## Jetons
 

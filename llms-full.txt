@@ -7665,7 +7665,7 @@ By default, a user who already has a Casdoor session can be signed in without en
 | `max_age=<seconds>` | The user must enter credentials again if they last entered them more than `<seconds>` seconds ago, or if Casdoor doesn't know when they did |
 | `prompt=none` | Casdoor shows no page. It signs the user in with the existing session, or sends an error back to the redirect URL |
 
-`prompt` takes a space-separated list of values. When the existing session doesn't satisfy `prompt=login` or `max_age`, a sign-in with that session fails with `login_required` and the message `Please sign in again`. The time at which the user entered credentials is in the `auth_time` claim of the ID token, and how they entered them is in its [`amr` claim](#amr).
+`prompt` takes a space-separated list of values. When the existing session doesn't satisfy `prompt=login` or `max_age`, a sign-in with that session fails with `login_required` and the message `Please sign in again`. The time at which the user entered credentials is in the `auth_time` claim of the ID token, and how they entered them is in its [`amr` claim](https://casdoor.ai/docs/how-to-connect/oauth#amr).
 
 Use `prompt=none` to check, for example from a hidden iframe, whether the user is still signed in. Casdoor then skips the automatic redirect to a single provider, and answers in the same way as a successful response would go, with `state` and `iss`, and with one of these errors:
 
@@ -7745,7 +7745,7 @@ The ID token carries these claims of the OpenID Connect specification:
 | Claim | When it's present |
 |---|---|
 | `auth_time` | When Casdoor knows the time at which the user last entered credentials |
-| `amr` | When Casdoor knows how the user entered those credentials, see [Authentication methods](#amr) |
+| `amr` | When Casdoor knows how the user entered those credentials, see [Authentication methods](https://casdoor.ai/docs/how-to-connect/oauth#amr) |
 | `at_hash` | When the ID token comes with an access token, and in the ID token of the authorization code grant |
 | `c_hash` | When the ID token comes with an authorization code |
 
@@ -13510,7 +13510,7 @@ Turn DCR on only for organizations that need it. Many setups work with applicati
 
 ### Find the registration endpoint {#registration-endpoint}
 
-The registration endpoint is `/api/oauth/register`. It takes an optional `organization` query parameter, the organization in which Casdoor creates the client. The default is `built-in`.
+The registration endpoint is `/api/oauth/register`. It takes an optional `organization` query parameter, the organization in which Casdoor creates the client. The default is the **Default DCR organization** of the global settings, which is `built-in` unless a global admin changes it.
 
 The discovery document advertises the endpoint when **Enable dynamic client registration** is on for the organization that clients register in, and leaves `registration_endpoint` out otherwise, so that clients ask for a client ID instead of failing to register. Request it:
 
@@ -13530,7 +13530,13 @@ Read the value of `registration_endpoint`:
 }
 ```
 
-The global discovery document has no `organization` parameter, so clients register in `built-in`. Two other discovery documents return `https://your-casdoor.com/api/oauth/register?organization=<organization>`, so that a client registers in that organization:
+The global discovery document has no `organization` parameter, so clients register in the default DCR organization, `built-in` unless you change it.
+
+If your clients and their users live in another organization and you keep DCR off in `built-in`, a global admin can choose that organization as **Default DCR organization** on the **Global Settings** page (`/settings`). The change applies without a restart.
+
+The global discovery documents, `/.well-known/openid-configuration` and `/.well-known/oauth-authorization-server`, then return `registration_endpoint`, `authorization_endpoint` and `client_id_metadata_document_supported` for that organization, for example `acme`, and a registration without the `organization` parameter goes to `acme`. The issuer and the JWKS stay the global ones, so the tokens of existing applications don't change. This helps MCP clients that start from the global issuer named in the protected resource metadata of an MCP server: they can only find the registration endpoint in the global discovery document.
+
+Two other discovery documents return `https://your-casdoor.com/api/oauth/register?organization=<organization>`, so that a client registers in that organization:
 
 - The discovery document of an application, `/.well-known/<application>/openid-configuration`, with the organization of the application.
 - The discovery document of an organization that has **Use organization issuer** turned on, `/.well-known/oauth-authorization-server/orgs/<organization>` or `/.well-known/openid-configuration/orgs/<organization>`. Its issuer is `https://your-casdoor.com/orgs/<organization>`. The [MCP gateway](https://casdoor.ai/docs/how-to-connect/mcp/gateway) names this issuer as the authorization server of the MCP servers of the organization.
@@ -14616,9 +14622,11 @@ This only applies to the Casdoor sign-in page of `app-built-in`. A sign-in for a
 
 ### Return to the same organization {#automatic-redirect-after-session-expiry}
 
-When a user submits the sign-in form, the browser stores the organization of the form in `localStorage` as `lastLoginOrg`, whether the sign-in succeeds or not. Visiting a sign-in page such as `/login/my-org` without submitting the form doesn't store anything.
+When a user signs in successfully with the sign-in form, including the sign-in page of an OAuth authorization request, the browser stores the organization of the form in `localStorage` as `lastLoginOrg`. A failed attempt, or visiting a sign-in page such as `/login/my-org` without signing in, doesn't change it.
 
 When a user who isn't signed in opens a page of the Casdoor admin console, for example after the session expired, Casdoor sends the user to `/login/<lastLoginOrg>`. If the browser hasn't stored an organization, or the stored organization is `built-in`, Casdoor sends the user to `/login`, where the user chooses the organization if the mode is `Input` or `Select`.
+
+The stored organization belongs to the browser, not to a user. For example, after an administrator tests an application's sign-in with a user of `my-org`, opening the console sends the administrator to `/login/my-org`, where `built-in/admin` can't sign in. On a sign-in page reached this way, **Sign in to another organization** clears `lastLoginOrg` and opens `/login`, and after signing in there the user goes to the console page they opened.
 
 ### See also
 

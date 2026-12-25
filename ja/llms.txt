@@ -34,6 +34,7 @@
 - [Nginx の裏側で Casdoor をデプロイする](https://casdoor.ai/ja/docs/deployment/nginx/): ドメインのリバース プロキシとして Nginx を Casdoor バックエンドの前に配置します。
 - [Kubernetes で Casdoor をデプロイする](https://casdoor.ai/ja/docs/deployment/k8s/): サンプルマニフェストを使用して Kubernetes クラスターに Casdoor をデプロイし、Ingress で公開し、oauth2-proxy で他のアプリケーションを保護します。
 - [Kubernetes Operatorを使ってCasdoorを実行する](https://casdoor.ai/ja/docs/deployment/kubernetes-operator/): Casdoor Kubernetes operatorをインストールし、CasdoorリソースからCasdoorインスタンスを実行し、組織とアプリケーションをKubernetesリソースとして宣言することで、クライアント資格情報をSecretsに格納します。
+- [High-availability cluster](https://casdoor.ai/ja/docs/deployment/cluster/): Run several Casdoor nodes behind a load balancer, with one leader for the scheduled jobs, tickets and caches shared between the nodes, and draining for rolling upgrades.
 - [ファイルによるデータの初期化と管理](https://casdoor.ai/ja/docs/deployment/data-initialization/): JSON または YAML ファイルから Casdoor に組織、アプリケーション、ユーザーおよびその他のオブジェクトを読み込み、ファイルとの同期を維持し、エクスポートします。
 - [Terraform で Casdoor を管理する](https://casdoor.ai/ja/docs/deployment/terraform/): 公式 Terraform プロバイダーを使用して、Casdoor の組織、アプリケーション、ユーザー、プロバイダー、証明書、ロール、権限、グループをコードとして管理します。
 - [フロントエンドファイルを CDN でホストする](https://casdoor.ai/ja/docs/deployment/deploy-cdn/): ストレージプロバイダーを通じてビルド済みの Casdoor フロントエンドを CDN にアップロードし、ブラウザが JavaScript と CSS を CDN から読み込むようにします。

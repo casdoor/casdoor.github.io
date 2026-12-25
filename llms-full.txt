@@ -26550,7 +26550,7 @@ What an action can't import, such as the factors of a system that doesn't export
 
 You need an admin account of the organization that the users go to. The organization can't be `built-in`, because every user of `built-in` is a global admin.
 
-1. In the Casdoor admin console, go to **Identity** > **Marketplace** and install the migration action of the source, such as **Keycloak Migration**, into the organization.
+1. In the Casdoor admin console, go to **Identity** > **Marketplace** and install the migration action of the source, such as **Keycloak Migration**. Install it into that organization or into `built-in`: an import action installed in `built-in` can be used by every organization.
 1. Go to **Admin** > **Migrations** and click **Add**.
 1. Choose the **Organization**, enter a **Name**, and choose the installed action as the **Action**.
 1. Fill in what the action needs: the **Host**, **Client ID** and **Client secret** of an API of the other system, the **Metadata**, or the export **Files**. The guide of each source lists them.
@@ -26694,7 +26694,7 @@ Users sign in with their email and password as before, because Casdoor accepts t
 
 1. In the Casdoor admin console, go to **Identity** > **Marketplace**.
 1. Search for **Auth0 Migration** and click **Install**.
-1. Choose the organization that the tenant goes to, and click **Install**.
+1. Click **Install**. The action goes into the organization you are in, usually `built-in` for the admin of the instance: an import action installed in `built-in` can be used by every organization, so it doesn't have to be in the organization that the tenant goes to.
 
 ### Create the migration
 
@@ -26703,7 +26703,7 @@ Users sign in with their email and password as before, because Casdoor accepts t
 
    | Field | Value |
    |---|---|
-   | **Organization** | The organization that you installed the action into. |
+   | **Organization** | The organization that the tenant goes to. Create it first if you only have `built-in`. |
    | **Name** | A name, such as `auth0`. |
    | **Action** | **Auth0 Migration**. |
    | **Host** | The domain of the tenant, such as `your-tenant.us.auth0.com`. Use the tenant's own domain, not a custom domain. |
@@ -26834,7 +26834,7 @@ Don't use **Partial export** in the Keycloak admin console. It has no users and 
 
 1. In the Casdoor admin console, go to **Identity** > **Marketplace**.
 1. Search for **Keycloak Migration** and click **Install**.
-1. Choose the organization that the realm goes to, and click **Install**.
+1. Click **Install**. The action goes into the organization you are in, usually `built-in` for the admin of the instance: an import action installed in `built-in` can be used by every organization, so it doesn't have to be in the organization that the realm goes to.
 
 ### Create the migration
 
@@ -26950,7 +26950,7 @@ The token acts with the permissions of the admin who created it. To import the c
 
 1. In the Casdoor admin console, go to **Identity** > **Marketplace**.
 1. Search for **Okta Migration** and click **Install**.
-1. Choose the organization that the Okta org goes to, and click **Install**.
+1. Click **Install**. The action goes into the organization you are in, usually `built-in` for the admin of the instance: an import action installed in `built-in` can be used by every organization, so it doesn't have to be in the organization that the Okta org goes to.
 
 ### Create the migration
 
@@ -26959,7 +26959,7 @@ The token acts with the permissions of the admin who created it. To import the c
 
    | Field | Value |
    |---|---|
-   | **Organization** | The organization that you installed the action into. |
+   | **Organization** | The organization that the Okta org goes to. Create it first if you only have `built-in`. |
    | **Name** | A name, such as `okta`. |
    | **Action** | **Okta Migration**. |
    | **Host** | The domain of the Okta org, such as `your-org.okta.com`. |

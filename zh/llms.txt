@@ -34,7 +34,7 @@
 - [在 Nginx 后部署 Casdoor](https://casdoor.ai/zh/docs/deployment/nginx/): 将 Nginx 置于 Casdoor 后端之前，作为您域名的反向代理。
 - [在 Kubernetes 上部署 Casdoor](https://casdoor.ai/zh/docs/deployment/k8s/): 使用示例清单在 Kubernetes 集群上部署 Casdoor，通过 Ingress 暴露它，并使用 oauth2-proxy 保护其他应用。
 - [使用 Kubernetes Operator 运行 Casdoor](https://casdoor.ai/zh/docs/deployment/kubernetes-operator/): 安装 Casdoor Kubernetes operator，从 Casdoor 资源运行 Casdoor 实例，并将组织和应用声明为 Kubernetes 资源，其客户端凭据存入 Secrets。
-- [High-availability cluster](https://casdoor.ai/zh/docs/deployment/cluster/): Run several Casdoor nodes behind a load balancer, with one leader for the scheduled jobs, tickets and caches shared between the nodes, and draining for rolling upgrades.
+- [高可用集群](https://casdoor.ai/zh/docs/deployment/cluster/): 在负载均衡器后运行多个 Casdoor 节点，其中一个领导者负责计划任务，票据和缓存在节点间共享，并支持滚动升级时的排空操作。
 - [使用文件初始化和管理数据](https://casdoor.ai/zh/docs/deployment/data-initialization/): 从 JSON 或 YAML 文件加载组织、应用、用户和其他对象到 Casdoor，与文件保持同步，并导出它们。
 - [使用 Terraform 管理 Casdoor](https://casdoor.ai/zh/docs/deployment/terraform/): 使用官方 Terraform provider 以代码方式管理 Casdoor 的组织、应用、用户、提供商、证书、角色、权限和组。
 - [在前端托管 CDN 上的文件](https://casdoor.ai/zh/docs/deployment/deploy-cdn/): 通过存储提供商将构建好的 Casdoor 前端上传到 CDN，以便浏览器从 CDN 加载 JavaScript 和 CSS。

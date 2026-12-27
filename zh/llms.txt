@@ -70,10 +70,12 @@
 - [连接 CAS 客户端](https://casdoor.ai/zh/docs/how-to-connect/cas/): 使用 Casdoor 作为中央认证服务 (CAS) 服务器，支持 CAS 1.0、2.0 和 3.0 客户端。
 - [Casdoor 作为开源 SAML 2.0 身份提供商 (IdP)](https://casdoor.ai/zh/docs/how-to-connect/saml/overview/): 将 Casdoor 用作免费、开源的 SAML 2.0 身份提供商，并连接任何 SAML 服务提供商 - 包括元数据 URL、回复 URL 和实体 ID、响应绑定、IdP 发起的单点登录、单点登出、SAML 属性和断言签名。
 - [通过 SAML 连接 AWS Client VPN](https://casdoor.ai/zh/docs/how-to-connect/saml/aws/): 将 Casdoor 用作 AWS Client VPN 的 SAML 身份提供商，以便用户使用其 Casdoor 账户登录 VPN。
+- [Connect AWS IAM Identity Center with SAML](https://casdoor.ai/zh/docs/how-to-connect/saml/aws-iam-identity-center/): Use Casdoor as the external SAML 2.0 identity provider of AWS IAM Identity Center (formerly AWS SSO), so that users sign in to the AWS access portal, AWS accounts, and applications with their Casdoor account.
 - [通过 SAML 连接 Keycloak](https://casdoor.ai/zh/docs/how-to-connect/saml/keycloak/): 将 Casdoor 作为 SAML 2.0 身份提供商添加到 Keycloak，以便用户使用其 Casdoor 账户登录 Keycloak。
 - [通过 SAML 连接 Google Workspace](https://casdoor.ai/zh/docs/how-to-connect/saml/google-workspace/): 使用 Casdoor 作为 Google Workspace 的 SAML 身份提供商，以便用户使用其 Casdoor 账户登录 Google。
 - [通过 SAML 连接 Appgate SDP](https://casdoor.ai/zh/docs/how-to-connect/saml/appgate/): 将 Casdoor 用作 Appgate SDP 的 SAML 身份提供商，Appgate SDP 通过 POST 接收 SAML 响应。
 - [通过 SAML 连接腾讯云](https://casdoor.ai/zh/docs/how-to-connect/saml/tencent-cloud/): 使用 Casdoor 作为腾讯云访问管理（CAM）的 SAML 身份提供商，以便用户以角色身份登录腾讯云。
+- [Connect JFrog Platform with SAML](https://casdoor.ai/zh/docs/how-to-connect/saml/jfrog/): Use Casdoor as the SAML identity provider of the JFrog Platform (JFrog Cloud and self-hosted Artifactory), so that users sign in to JFrog with their Casdoor account.
 - [MCP服务器概览](https://casdoor.ai/zh/docs/how-to-connect/mcp/overview/): Casdoor 将其管理 API 作为 Model Context Protocol (MCP) 服务器暴露在 /api/mcp，并且可以注册、浏览和扫描外部 MCP 服务器。
 - [MCP 认证](https://casdoor.ai/zh/docs/how-to-connect/mcp/authentication/): MCP 客户端如何发现 Casdoor MCP 服务器的 OAuth 2.0 要求，以及请求的认证方式。
 - [MCP工具参考](https://casdoor.ai/zh/docs/how-to-connect/mcp/tools/): 用于管理应用和用户的 Casdoor MCP 服务器工具，如何列出和调用它们，以及结果的格式。

@@ -129,6 +129,7 @@ The full text of every page is in https://casdoor.ai/llms-full.txt.
 - [Restrict sign-in by user tags](https://casdoor.ai/docs/application/tags/): Allow only users with a matching tag to sign in to an application.
 - [Require an invitation code at sign-up](https://casdoor.ai/docs/application/invitation-code/): Allow only invited users to sign up to an application by requiring a valid invitation code on the sign-up page.
 - [Share an application between organizations](https://casdoor.ai/docs/application/shared-application/): Let the users of every organization sign in to one application, with a client ID per organization.
+- [Workbench portal](https://casdoor.ai/docs/application/portal/): Give the users of an organization one page to open every app they may sign in to and the intranet links you add, with favorites, recently used apps, search, a notice and usage statistics.
 
 ## Marketplace
 

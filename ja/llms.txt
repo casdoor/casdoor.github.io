@@ -70,12 +70,12 @@
 - [CAS クライアントの接続](https://casdoor.ai/ja/docs/how-to-connect/cas/): Casdoor を CAS 1.0、2.0、3.0 クライアント向けの Central Authentication Service (CAS) サーバーとして使用します。
 - [オープンソースの SAML 2.0 アイデンティティプロバイダー (IdP) としての Casdoor](https://casdoor.ai/ja/docs/how-to-connect/saml/overview/): 無料のオープンソース SAML 2.0 アイデンティティプロバイダーとして Casdoor を使用し、任意の SAML サービスプロバイダーと接続します。メタデータ URL、リプライ URL とエンティティ ID、レスポンスバインディング、IdP 開始型 SSO、シングルログアウト、SAML 属性、アサーション署名について説明します。
 - [AWS Client VPN を SAML で接続する](https://casdoor.ai/ja/docs/how-to-connect/saml/aws/): Casdoor を AWS Client VPN の SAML アイデンティティプロバイダーとして使用し、ユーザーが Casdoor アカウントで VPN にサインインできるようにします。
-- [Connect AWS IAM Identity Center with SAML](https://casdoor.ai/ja/docs/how-to-connect/saml/aws-iam-identity-center/): Use Casdoor as the external SAML 2.0 identity provider of AWS IAM Identity Center (formerly AWS SSO), so that users sign in to the AWS access portal, AWS accounts, and applications with their Casdoor account.
+- [AWS IAM Identity Center と SAML で連携する](https://casdoor.ai/ja/docs/how-to-connect/saml/aws-iam-identity-center/): Casdoor を AWS IAM Identity Center（旧称：AWS SSO）の外部 SAML 2.0 アイデンティティプロバイダーとして使用し、ユーザーが Casdoor アカウントで AWS アクセスポータル、AWS アカウント、およびアプリケーションにサインインできるようにします。
 - [Keycloak を SAML で接続する](https://casdoor.ai/ja/docs/how-to-connect/saml/keycloak/): Casdoor を Keycloak の SAML 2.0 ID プロバイダーとして追加し、ユーザーが Casdoor アカウントで Keycloak にサインインできるようにします。
 - [Google Workspace と SAML の連携](https://casdoor.ai/ja/docs/how-to-connect/saml/google-workspace/): ユーザーが Casdoor アカウントで Google にサインインできるように、Casdoor を Google Workspace の SAML ID プロバイダーとして使用します。
 - [Appgate SDP を SAML で接続する](https://casdoor.ai/ja/docs/how-to-connect/saml/appgate/): Casdoor を Appgate SDP の SAML アイデンティティプロバイダーとして使用し、SAML レスポンスを POST で受け取ります。
 - [Tencent Cloud と SAML の接続](https://casdoor.ai/ja/docs/how-to-connect/saml/tencent-cloud/): Casdoor を Tencent Cloud Access Management (CAM) の SAML アイデンティティプロバイダーとして使用し、ユーザーがロール経由で Tencent Cloud にサインインできるようにします。
-- [Connect JFrog Platform with SAML](https://casdoor.ai/ja/docs/how-to-connect/saml/jfrog/): Use Casdoor as the SAML identity provider of the JFrog Platform (JFrog Cloud and self-hosted Artifactory), so that users sign in to JFrog with their Casdoor account.
+- [SAML による JFrog Platform の接続](https://casdoor.ai/ja/docs/how-to-connect/saml/jfrog/): Casdoor を JFrog Platform（JFrog Cloud およびセルフホスト型の Artifactory）の SAML ID プロバイダーとして使用し、ユーザーが Casdoor アカウントで JFrog にサインインできるようにします。
 - [MCP サーバー概要](https://casdoor.ai/ja/docs/how-to-connect/mcp/overview/): Casdoor exposes its management API as a Model Context Protocol (MCP) server at /api/mcp, and it can register, browse, and scan for external MCP servers.
 - [MCP 認証](https://casdoor.ai/ja/docs/how-to-connect/mcp/authentication/): MCP クライアントが Casdoor MCP サーバーの OAuth 2.0 要件を検出する方法と、リクエストを認証するための手段。
 - [MCPツールリファレンス](https://casdoor.ai/ja/docs/how-to-connect/mcp/tools/): アプリケーションとユーザーを管理するためのCasdoor MCPサーバーのツール、それらのリスト方法と呼び出し方法、および結果のフォーマットについて説明します。
@@ -127,6 +127,7 @@
 - [ユーザータグによるサインイン制限](https://casdoor.ai/ja/docs/application/tags/): 一致するタグを持つユーザーのみがアプリケーションにサインインできるようにします。
 - [サインアップ時に招待コードを要求する](https://casdoor.ai/ja/docs/application/invitation-code/): サインアップページで有効な招待コードを必須にすることで、招待されたユーザーのみがアプリケーションにサインアップできるようにします。
 - [組織間でアプリケーションを共有する](https://casdoor.ai/ja/docs/application/shared-application/): 各組織のユーザーが同じアプリケーションにサインインでき、組織ごとに個別のクライアント ID を使用できるようにします。
+- [ワークベンチポータル](https://casdoor.ai/ja/docs/application/portal/): 組織のユーザーに対し、サインイン可能なすべてのアプリと追加したイントラネットリンクを1つのページで開けるようにします。お気に入り、最近使用したアプリ、検索機能、お知らせ、利用統計を提供します。
 
 ## マーケットプレイス
 

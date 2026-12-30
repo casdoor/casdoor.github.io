@@ -1587,7 +1587,9 @@ These products document Casdoor as a single sign-on (SSO) option in their own do
 
 URL: https://casdoor.ai/docs/commercial-support/
 
-Casdoor is free and open source under Apache-2.0, and every feature, including enterprise SSO, SCIM, MFA and Casbin authorization, is in the open-source edition. Commercial support is a service, not a feature gate.
+Casdoor comes in three editions. The open-source edition is free under Apache-2.0. The commercial and enterprise editions add features whose code is in the `ee/` and `web/src/ee/` directories, under the [Casdoor Enterprise License](https://github.com/casdoor/casdoor/blob/master/ee/LICENSE), and they need a license key in production. Some features of the Apache-2.0 code also need a license key, such as replacing the "Powered by Casdoor" footer with your own [Footer HTML](https://casdoor.ai/docs/application/terminology#ui-customization). See [self-hosted pricing](https://www.casdoor.com/pricing/self-hosted) for what each edition includes.
+
+A support contract is separate from the edition: it is a service, and it does not include an edition license. You can buy support for any edition, and an edition license without support.
 
 Casbin offers annual support contracts for self-hosted Casdoor and for [Casdoor Cloud](https://www.casdoor.com/pricing). They are for teams that need a support line, documents for a procurement or security review, or help with a migration or a high-availability rollout.
 
@@ -1632,7 +1634,7 @@ The table describes each project as of 2026. Products change quickly; check the 
 | | Casdoor | Keycloak | Authentik | Auth0 | Logto |
 |---|---|---|---|---|---|
 | Backend language | Go | Java (Quarkus) | Python and Go | Closed source | TypeScript (Node.js) |
-| License | Apache-2.0 | Apache-2.0 | MIT core, paid enterprise features | Proprietary SaaS | MPL-2.0 |
+| License | Apache-2.0 core, paid commercial and enterprise features | Apache-2.0 | MIT core, paid enterprise features | Proprietary SaaS | MPL-2.0 |
 | Self-hosting | Yes | Yes | Yes | No (private cloud on enterprise plans) | Yes |
 | Databases | MySQL, MariaDB, PostgreSQL, SQL Server, Oracle, SQLite, TiDB, CockroachDB | PostgreSQL, MySQL, MariaDB, SQL Server, Oracle | PostgreSQL | Managed | PostgreSQL |
 | OAuth 2.0 / OIDC | Yes | Yes | Yes | Yes | Yes |
@@ -1682,7 +1684,7 @@ This page compares the four most common self-hosted, open-source identity provid
 | | Casdoor | Keycloak | ZITADEL | authentik |
 |---|---|---|---|---|
 | Language | Go, React UI | Java (Quarkus) | Go, TypeScript login UI | Python and Go |
-| License | Apache-2.0 | Apache-2.0 | AGPL-3.0 | MIT core, enterprise features under a commercial license |
+| License | Apache-2.0 core, commercial and enterprise features under a commercial license | Apache-2.0 | AGPL-3.0 | MIT core, enterprise features under a commercial license |
 | Databases | MySQL, MariaDB, PostgreSQL, SQL Server, Oracle, SQLite, TiDB, CockroachDB | PostgreSQL, MySQL, MariaDB, SQL Server, Oracle | PostgreSQL | PostgreSQL |
 | Multi-tenancy | [Organizations](https://casdoor.ai/docs/organization/overview), each with its own users, applications, providers, and roles | Realms, plus Organizations inside a realm | Instances, and organizations inside an instance | Brands for separate branding; separate tenants are an alpha enterprise feature |
 
@@ -1834,7 +1836,7 @@ Authentik and Casdoor are both popular choices for self-hosted single sign-on, f
 |---|---|---|
 | Backend | Go, single binary | Python (Django) server and worker, with Go outposts |
 | Database | MySQL, MariaDB, PostgreSQL, SQL Server, Oracle, SQLite, and others | PostgreSQL |
-| License | Apache-2.0 | MIT for the core; some features require the paid Enterprise edition |
+| License | Apache-2.0 for the core; commercial and enterprise features under a commercial license | MIT for the core; some features require the paid Enterprise edition |
 | Login modeling | Per-application sign-in and sign-up pages configured in the UI | Flows built from stages and policies |
 | OAuth 2.0, OIDC, SAML | Yes | Yes |
 | CAS | Built in | No |
@@ -1874,7 +1876,7 @@ Casdoor offers two routes to the same result. [Sites](https://casdoor.ai/docs/si
 
 ### Licensing
 
-Casdoor's repository is Apache-2.0 throughout.
+Casdoor's core is Apache-2.0. The features of the commercial and enterprise editions are in the `ee/` and `web/src/ee/` directories, under the [Casdoor Enterprise License](https://github.com/casdoor/casdoor/blob/master/ee/LICENSE), and need a license key in production. See [self-hosted pricing](https://www.casdoor.com/pricing/self-hosted).
 
 Authentik's core is MIT-licensed, and a set of features is reserved for the Enterprise edition. Check Authentik's current pricing page for the list, because it changes between releases.
 
@@ -1886,7 +1888,7 @@ Casdoor exposes its management API as an [MCP server](https://casdoor.ai/docs/ho
 
 Choose **Authentik** if you want to design login logic as flows with policies, or you already rely on its proxy outposts.
 
-Choose **Casdoor** if you want a single small service, more built-in sign-in providers, a CAS server, a choice of databases, an Apache-2.0 license for every feature in the repository, or built-in MCP support.
+Choose **Casdoor** if you want a single small service, more built-in sign-in providers, a CAS server, a choice of databases, an Apache-2.0 core, or built-in MCP support.
 
 You can self-host Casdoor for free, or let us run it: [Casdoor Cloud](https://www.casdoor.com/pricing?utm_source=casdoor.ai&utm_medium=docs&utm_content=comparison) gives you a dedicated instance, priced per instance rather than per user.
 
